@@ -2,7 +2,7 @@
 
 A pixel-art game that teaches wireless communication. The city is offline: learn how a signal travels, beat the bosses and turn the lights back on.
 
-**[Play it here](https://YOUR-USERNAME.github.io/signal-city/)**
+**[Play it here](https://nour-malek-yahiaoui.github.io/signal-city/)**
 
 ![The city lights up, building by building, as chapters are completed](docs/city.gif)
 
